@@ -15,14 +15,14 @@
 #include <DHT.h>
 
 // ---------- SETTINGS ----------
-const char* WIFI_SSID = "NITHIN";
-const char* WIFI_PASS = "unnikrishnan@9526";
+const char* WIFI_SSID = "your-wifi-ssid";
+const char* WIFI_PASS = "your-wifi-password";
 
 const long  GMT_OFFSET_SEC = 19800;   // IST = UTC+5:30
 const char* NTP1 = "pool.ntp.org";
 const char* NTP2 = "time.google.com";
 
-String NAMES[4] = {"Room Light", "Fan", "Terrace Light", "Plug"};
+String NAMES[4] = {"Room Light", "Fan", "Light1", "Plug"};
 const int FAN_INDEX = 1;
 
 float AUTO_ON_TEMP  = 30.0;           // fan ON above this (C)
